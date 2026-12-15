@@ -1,4 +1,4 @@
-version: 202611229aa27dacbbe37c39c9dfecfb4d0365f89e0b7d77
+version: 202612167a6aa33347996a740cbcf0062f237bab2468c473
 downloadprefix: http://projectquarm.com/rof/
 downloads:
 - name: RaceData.txt
@@ -14,8 +14,8 @@ downloads:
   date: "20250619"
   size: 160256
 - name: eqgame.dll
-  md5: 8ab84983afad1a9c025f3eb45fd394ce
-  date: "20261122"
+  md5: 1e43601dd759a3d44609466afc33322e
+  date: "20261216"
   size: 313856
 - name: eqw.dll
   md5: d59cc63a5f569a848f6dadbdbeb9b6ed
